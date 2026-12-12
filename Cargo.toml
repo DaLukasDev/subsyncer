@@ -29,7 +29,7 @@ axum = "0.8.9"
 ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "tracing", "download-binaries", "tls-rustls", "api-22"] }
 rusqlite = { version = "0.43.0", features = ["bundled"] }
 tempfile = "3.27.0"
-walkdir = "2.5.0"
+walkdir = "3.1.0"
 serde_urlencoded = "0.7.1"
 
 # The alignment code is numeric; keep tests fast in debug builds.
