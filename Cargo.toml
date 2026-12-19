@@ -27,9 +27,9 @@ tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt", "jso
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "sync", "signal", "net", "time"] }
 axum = "0.8.9"
 ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "tracing", "download-binaries", "tls-rustls", "api-22"] }
-rusqlite = { version = "0.43.0", features = ["bundled"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
 tempfile = "3.27.0"
-walkdir = "2.5.0"
+walkdir = "3.1.1"
 serde_urlencoded = "0.7.1"
 
 # The alignment code is numeric; keep tests fast in debug builds.
